@@ -16,7 +16,7 @@ _Last groomed: 2026-09-21, after the graph-view render pass._
 | Tag completion | Typing `#` could complete against known tags the way `[[` does for notes |
 | Unlinked mentions | Backlinks panel shows explicit links only; Obsidian-style "this note's name appears un-linked in 4 files" is a separate index pass |
 | Embeds / transclusion | `![[note]]` rendering a note inline — needs a block-projection surface decision |
-| Note aliases / frontmatter | YAML frontmatter is currently plain text; aliases would feed resolution and completion |
+| Note aliases / frontmatter | YAML frontmatter is drawn as a metadata block but not parsed into fields; aliases would feed resolution and completion |
 | Graph: tag nodes | Unresolved targets are graph nodes now (drawn hollow) and colour clusters by folder or tag; **tags themselves** as nodes you can link through is the part still outstanding |
 | Index scaling | Full synchronous scan at workspace-open and per-event re-read; fine to ~thousands of notes, wants a background/incremental pass for huge vaults |
 
