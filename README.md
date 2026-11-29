@@ -221,9 +221,10 @@ welcome. README capabilities describe the current source; published downloads
 can lag behind it. Check the [release notes](https://github.com/SuperJackfruitLabs/supermd/releases)
 for fixes and known issues in the version you install.
 
-In v0.0.16, closing every window can leave the app running without a way to
-open a new one. Quit and relaunch to recover, or keep a second window open;
-see [#53](https://github.com/SuperJackfruitLabs/supermd/issues/53).
+Since v0.0.17, closing the last window no longer strands the app: click the
+Dock icon or use File → New Window to open one. In v0.0.16 there was no way
+back; quit and relaunch to recover, or keep a second window open
+([#53](https://github.com/SuperJackfruitLabs/supermd/issues/53)).
 
 ## License
 
