@@ -133,18 +133,19 @@ Grab the build for your platform from the
 
 **macOS** — download the DMG, drag **SuperMD** onto **Applications**, done. If you
 launch it straight from the disk image instead, SuperMD notices and
-offers to move itself. The [v0.0.16 release notes](https://github.com/SuperJackfruitLabs/supermd/releases/tag/v0.0.16)
-identify its DMG as signed and notarized. Double-click any `.md` file to open it ("Open
+offers to move itself. The release DMG is signed with a Developer ID and
+notarized. Double-click any `.md` file to open it ("Open
 With → SuperMD" for other text), drop a folder on the window or Dock
 icon to open a workspace, and SuperMD reopens your last workspace on
 launch (File → Open Recent has the rest).
 
 **Linux (x86_64)** — install the `.deb`, or unpack the tarball and run
 `./install.sh` (installs to `~/.local`, registers the .desktop entry
-and markdown association). Wayland and X11 both supported. In v0.0.16,
-`install.sh` does not copy the bundled plugins: use the `.deb` or run the
-unpacked binary beside its `plugins/` directory to keep them available.
-The installer fix is on the default branch for a subsequent release.
+and markdown association). Wayland and X11 both supported. Since
+v0.0.17, `install.sh` also copies the bundled plugins to
+`~/.local/lib/supermd/plugins`, where the app looks for them. In v0.0.16
+it did not: there, use the `.deb` or run the unpacked binary beside its
+`plugins/` directory.
 
 **Windows (x64)** — run `SuperMD-Setup-<version>.exe` (Start Menu
 entry, optional `.md` association, uninstaller) or use the portable
